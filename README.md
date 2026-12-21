@@ -66,7 +66,7 @@ A glimpse into our PC Assembly Session at the Active Learning Lab, UTM.
 </p>
 
 <p align="center">
-  <img src="Images/group-photo2.jpg" width="85%" alt="PC Assembly Activity 2">
+  <img src="Images/group-photo-2.jpg" width="85%" alt="PC Assembly Activity 2">
 </p>
 
 <p align="center">
