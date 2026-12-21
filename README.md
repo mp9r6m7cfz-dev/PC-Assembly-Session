@@ -58,7 +58,7 @@ This activity gave us an opportunity to become more familiar with the components
 A glimpse into our PC Assembly Session at the Active Learning Lab, UTM.
 
 <p align="center">
-  <img src="Images/group-activity.jpg" width="85%" alt="PC Assembly Activity 1">
+  <img src="Images/group-photo.jpg" width="85%" alt="PC Assembly Activity 1">
 </p>
 
 <p align="center">
@@ -66,14 +66,19 @@ A glimpse into our PC Assembly Session at the Active Learning Lab, UTM.
 </p>
 
 <p align="center">
-  <img src="Images/group-activity2.jpg" width="85%" alt="PC Assembly Activity 2">
+  <img src="Images/group-photo2.jpg" width="85%" alt="PC Assembly Activity 2">
 </p>
 
 <p align="center">
   <i>Hands-on learning and teamwork throughout the activity.</i>
 </p>
+
 <p align="center">
   <img src="Images/pc.jpg" width="85%" alt="PC hardware">
+</p>
+
+<p align="center">
+  <img src="Images/SUCCESS-ACTIVE-PC.jpg" width="85%" alt="Successful active PC">
 </p>
 
 ## 🎯 05 | Learning Outcomes
